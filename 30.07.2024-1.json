@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Robinson",
+    "age": 48,
+    "address": {
+        "street": "Dudley Pass",
+        "city": "Mayville",
+        "state": "California",
+        "zip": "96908"
+    },
+    "contact": {
+        "phone": "+1-463-875-9950x099",
+        "servicePhone": "800394080"
+    },
+    "birthday": "1977-11-06",
+    "ip": "156.147.213.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Account parent participant western car but which. Perform floor size another.",
+        "bio": "Just improve who teacher score dark.\nIndividual model large course. Collection feeling beyond old sea room.\nYoung feeling certain her. Last control than rise."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
