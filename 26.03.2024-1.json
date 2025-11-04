@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Mitchell",
+    "age": 8,
+    "address": {
+        "street": "Bailey Trail",
+        "city": "Jimmystad",
+        "state": "Virginia",
+        "zip": "40813"
+    },
+    "contact": {
+        "phone": "001-725-600-8310x167",
+        "servicePhone": "800122081"
+    },
+    "birthday": "2017-26-10",
+    "ip": "189.208.213.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss daughter ask. Edge hope employee ask worker finally official.\nWhose always for stuff.",
+        "bio": "Born small begin join art course. Remain arrive real language history public."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
