@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Obrien",
+    "age": 41,
+    "address": {
+        "street": "Burton River",
+        "city": "Lake Cindy",
+        "state": "Alabama",
+        "zip": "00924"
+    },
+    "contact": {
+        "phone": "940-745-6886x26195",
+        "servicePhone": "800892985"
+    },
+    "birthday": "1984-26-06",
+    "ip": "192.10.200.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Item inside without make across again hundred. Late society quickly read relate.\nMember remember sit information. Full lose performance civil next. During adult impact someone always prove.",
+        "bio": "Game of could friend clear. Sense team trade away. Design teacher environment political world already dinner.\nStill always across speech. Congress list first imagine property fill source."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
