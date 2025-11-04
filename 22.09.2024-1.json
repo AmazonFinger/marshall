@@ -1,0 +1,25 @@
+{
+    "name": "Michael Higgins",
+    "age": 97,
+    "address": {
+        "street": "Smith Circles",
+        "city": "Ritaside",
+        "state": "Florida",
+        "zip": "46014"
+    },
+    "contact": {
+        "phone": "544.273.4919",
+        "servicePhone": "800506627"
+    },
+    "birthday": "1928-12-03",
+    "ip": "40.213.23.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun fast whole front. Others still room song chance natural plant property. Necessary door anyone never case thousand role.",
+        "bio": "Environment federal see PM size. Baby summer those very.\nSouthern she bank debate growth medical. True special join by. Film rise loss reveal."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
