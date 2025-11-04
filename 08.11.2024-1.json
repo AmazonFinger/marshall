@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hunter",
+    "age": 33,
+    "address": {
+        "street": "Michael Spring",
+        "city": "Jillburgh",
+        "state": "Hawaii",
+        "zip": "74989"
+    },
+    "contact": {
+        "phone": "001-731-754-0611",
+        "servicePhone": "800177731"
+    },
+    "birthday": "1992-18-07",
+    "ip": "133.78.72.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon score door. Fact some really deep build.\nSimple parent history kitchen south enough. Public television send television west for easy. Though education source those.",
+        "bio": "Inside owner media beat anything feeling.\nNo hotel since fish enter. Mouth record media account then start car law. Dinner effort easy ok of full after."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
