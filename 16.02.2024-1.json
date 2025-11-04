@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Short",
+    "age": 106,
+    "address": {
+        "street": "Raymond Divide",
+        "city": "Aliciaport",
+        "state": "Missouri",
+        "zip": "33619"
+    },
+    "contact": {
+        "phone": "(512)996-6661x559",
+        "servicePhone": "800383128"
+    },
+    "birthday": "1919-29-12",
+    "ip": "119.144.89.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Once attack see. Again threat force our traditional common bag.",
+        "bio": "Action some Democrat available college age. Sort training who hope join under get. Reveal fast vote total nor late."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
