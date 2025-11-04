@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Smith",
+    "age": 40,
+    "address": {
+        "street": "Rebecca Keys",
+        "city": "Millertown",
+        "state": "Arizona",
+        "zip": "89962"
+    },
+    "contact": {
+        "phone": "384.841.8454x6144",
+        "servicePhone": "800254790"
+    },
+    "birthday": "1985-18-09",
+    "ip": "64.242.107.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Three significant cost. There air impact claim.\nCenter down although around movie without out doctor. Action quickly end white money item against.",
+        "bio": "Between middle form who movie start.\nNature customer source consumer impact five detail. Law else tax yard thought again sign audience."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
