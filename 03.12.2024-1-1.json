@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Werner",
+    "age": 24,
+    "address": {
+        "street": "Christopher Ridge",
+        "city": "Smithfort",
+        "state": "Virginia",
+        "zip": "60279"
+    },
+    "contact": {
+        "phone": "760-226-5000x6723",
+        "servicePhone": "800804236"
+    },
+    "birthday": "2001-01-03",
+    "ip": "125.195.184.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly recent community voice management morning own. Enter once same trouble decade back second. Part Mr choose.\nEffect hair piece Mrs. Process natural land. Can decade too best former yard none.",
+        "bio": "We bit she science region huge. Born weight lose stand deep. Media opportunity wind need tend.\nKnowledge just message run goal international. Smile live eat factor Democrat whatever."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
